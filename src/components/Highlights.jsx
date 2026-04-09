@@ -2,7 +2,7 @@ import React from 'react'
 
 function Highlights({ stats }) {
   return (
-    <div className="bg-white/70 backdrop-blur-md border border-white/80 rounded-2xl p-5 flex flex-col gap-3 shadow-md shadow-blue-50 hover:shadow-lg hover:scale-[1.02] transition-all duration-200">
+    <div className="bg-white/70 backdrop-blur-md border border-white/80 rounded-2xl p-4 md:p-5 flex flex-col gap-3 shadow-md shadow-blue-50 hover:shadow-lg hover:scale-[1.02] transition-all duration-200">
 
       {/* Title */}
       <h2 className="text-slate-400 text-xs font-semibold tracking-widest uppercase">
@@ -11,7 +11,7 @@ function Highlights({ stats }) {
 
       {/* Value + Unit */}
       <div className="flex items-end gap-1">
-        <span className="text-4xl font-light text-slate-700">{stats.value}</span>
+        <span className="text-3xl md:text-4xl font-light text-slate-700">{stats.value}</span>
         <span className="text-sky-400 text-sm mb-1">{stats.unit}</span>
       </div>
 

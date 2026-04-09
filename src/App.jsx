@@ -25,11 +25,11 @@ function App() {
 
   return (
     <>
-      <div className="min-h-screen bg-gradient-to-br from-sky-100 via-blue-50 to-indigo-100 flex items-start justify-center pt-16 px-8">
-        <div className="flex gap-8 w-full max-w-5xl">
+      <div className="min-h-screen bg-gradient-to-br from-sky-100 via-blue-50 to-indigo-100 flex items-start justify-center pt-8 md:pt-16 px-4 md:px-8 pb-8">
+        <div className="flex flex-col md:flex-row gap-6 w-full max-w-5xl">
 
           {/* Left Panel - Temperature */}
-          <div className="w-72 flex-shrink-0 bg-white/70 backdrop-blur-md rounded-3xl p-6 shadow-xl shadow-blue-100 border border-white/80">
+          <div className="w-full md:w-72 md:flex-shrink-0 bg-white/70 backdrop-blur-md rounded-3xl p-6 shadow-xl shadow-blue-100 border border-white/80">
             {weatherData && (
               <Temperature
                 setCity={setCity}
@@ -52,10 +52,10 @@ function App() {
             <div className="grid grid-cols-2 gap-4">
               {weatherData && (
                 <>
-                  <Highlights stats={{ title: "Wind Status",  value: weatherData.current.wind_mph,    unit: "mph",   direction: weatherData.current.wind_dir }} />
-                  <Highlights stats={{ title: "Humidity",     value: weatherData.current.humidity,     unit: "%"  }} />
-                  <Highlights stats={{ title: "Visibility",   value: weatherData.current.vis_miles,    unit: "miles" }} />
-                  <Highlights stats={{ title: "Air Pressure", value: weatherData.current.pressure_mb,  unit: "mb" }} />
+                  <Highlights stats={{ title: "Wind Status",  value: weatherData.current.wind_mph,   unit: "mph",  direction: weatherData.current.wind_dir }} />
+                  <Highlights stats={{ title: "Humidity",     value: weatherData.current.humidity,    unit: "%"  }} />
+                  <Highlights stats={{ title: "Visibility",   value: weatherData.current.vis_miles,   unit: "miles" }} />
+                  <Highlights stats={{ title: "Air Pressure", value: weatherData.current.pressure_mb, unit: "mb" }} />
                 </>
               )}
             </div>
